@@ -1,0 +1,13 @@
+Usage: twak compete [options] [command]
+
+BNB HACK: AI TRADING AGENT EDITION — register and check status (BSC)
+
+Options:
+  -h, --help          display help for command
+
+Commands:
+  register [options]  Register your agent wallet for BNB HACK: AI TRADING AGENT
+                      EDITION (BSC)
+  status [options]    Check whether your agent wallet is registered and the
+                      registration deadline
+  help [command]      display help for command

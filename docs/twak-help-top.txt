@@ -1,0 +1,66 @@
+╭────────────────────────────────────────╮
+│                                        │
+│                  @@=+                  │
+│             @@@@@@@=======             │
+│       @@@@@@@@@@@@@============+       │
+│    @@@@@@@@@@@@@@@@================    │
+│    @@@@@@@@@@@@@@@@+===============    │
+│    @@@@@@@@@@@@@@@@++++============    │
+│    @@@@@@@@@@@@@@@@++++++++++=====+    │
+│    @@@@@@@@@@@@@@@@**++++++++++++++    │
+│    @@@@@@@@@@@@@@@@********++++++++    │
+│    @@@@@@@@@@@@@@@@**************++    │
+│    @@@@@@@@@@@@@@@@#####***********    │
+│     @@@@@@@@@@@@@@@###########****     │
+│      @@@@@@@@@@@@@@%##############     │
+│      @@@@@@@@@@@@@@%%%%%%%#######      │
+│       @@@@@@@@@@@@@%%%%%%%%%%%%%       │
+│         @@@@@@@@@@@%%%%%%%%%%%         │
+│           @@@@@@@@@@@@@%%%%%           │
+│             @@@@@@@@@@@@@@             │
+│               @@@@@@@@@@               │
+│                   @@                   │
+│                                        │
+│    Trust Wallet Agent Kit              │
+│    v0.18.0                             │
+│                                        │
+╰────────────────────────────────────────╯
+Usage: twak [options] [command]
+
+Trust Wallet Agent — AI-powered multichain wallet SDK
+
+Options:
+  -V, --version                                  output the version number
+  --no-analytics                                 Disable telemetry for this invocation
+  -h, --help                                     display help for command
+
+Commands:
+  init [options]                                 Initialize twak configuration
+  setup [options]                                Interactive onboarding: credentials, harness wiring, wallet
+  auth                                           Manage authentication
+  wallet                                         Manage agent wallet
+  transfer [options]                             Transfer tokens to an address
+  swap [options] <amountOrFrom> <fromOrTo> [to]  Quote or execute a token swap
+  erc20                                          ERC-20 token operations
+  erc8004                                        ERC-8004 Identity Registry — manage AI-agent identities
+  erc8183                                        ERC-8183 Agentic Commerce — on-chain job escrows between AI agents
+  compete                                        BNB HACK: AI TRADING AGENT EDITION — register and check status (BSC)
+  alert                                          Manage price alerts
+  price [options] <token>                        Get token price
+  search [options] <query>                       Search for tokens
+  history [options]                              Get transaction history (single chain with --chain, or all chains without)
+  tx [options] <hash>                            Get transaction details by hash (on-chain RPC lookup)
+  chains [options]                               List supported chains
+  balance [options]                              Get token balance for an address (native or ERC-20)
+  asset [options] <assetId>                      Get asset info
+  validate [options]                             Validate an address
+  trending [options]                             Get trending tokens by market activity or category
+  dapps [options]                                Browse DeFi protocols and DApps (data from DeFi Llama)
+  risk [options] <assetId>                       Check token risk and security info
+  serve [options]                                Start MCP server (stdio) or REST API server for AI agent connection
+  onramp                                         Buy or sell crypto with fiat currency
+  automate                                       Manage DCA and limit order automations
+  x402                                           x402 micropayment protocol — pay HTTP endpoints that require on-chain payment
+  telemetry [options]                            Manage telemetry settings (off by default — use --opt-in to enable)
+  watch [options]                                Background watcher — polls prices to trigger alerts and execute DCA/limit automations
+  help [command]                                 display help for command

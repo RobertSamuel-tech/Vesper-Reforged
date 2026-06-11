@@ -1,0 +1,17 @@
+Usage: twak erc8004 [options] [command]
+
+ERC-8004 Identity Registry — manage AI-agent identities
+
+Options:
+  -h, --help                        display help for command
+
+Commands:
+  register [options]                Mint a new ERC-8004 agent identity (NFT)
+  set-uri [options] <agentId>       Update the agentURI of an existing identity
+  set-metadata [options] <agentId>  Set a metadata entry on an identity (value
+                                    can be 0x-hex or plain string)
+  get-metadata [options] <agentId>  Read a metadata entry from an identity
+                                    (returns raw bytes as 0x-hex)
+  show [options] <agentId>          Show on-chain state of an ERC-8004 agent
+                                    identity
+  help [command]                    display help for command

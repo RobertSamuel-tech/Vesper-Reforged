@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" font-family="ui-monospace, 'Cascadia Code', monospace">
+  <defs>
+    <marker id="arrow2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#22d3ee" />
+    </marker>
+    <linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="460" fill="url(#bg2)" />
+
+  <text x="600" y="36" fill="#e2e8f0" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="2">VESPER — TRADE LIFECYCLE</text>
+
+  <!-- Row 1: 4 boxes -->
+  <!-- Signal -->
+  <g>
+    <rect x="40" y="80" width="240" height="90" rx="10" fill="#1e293b" stroke="#22d3ee" stroke-width="1.5"/>
+    <text x="160" y="110" fill="#67e8f9" font-size="11" text-anchor="middle" letter-spacing="1.5">1 · SCANNER</text>
+    <text x="160" y="135" fill="#f1f5f9" font-size="15" font-weight="700" text-anchor="middle">Funding Signal</text>
+    <text x="160" y="155" fill="#94a3b8" font-size="11" text-anchor="middle">Negative funding rate detected</text>
+  </g>
+
+  <!-- x402 Purchase -->
+  <g>
+    <rect x="320" y="80" width="240" height="90" rx="10" fill="#1e293b" stroke="#a78bfa" stroke-width="1.5"/>
+    <text x="440" y="110" fill="#c4b5fd" font-size="11" text-anchor="middle" letter-spacing="1.5">2 · x402</text>
+    <text x="440" y="135" fill="#f1f5f9" font-size="15" font-weight="700" text-anchor="middle">Premium Data Purchase</text>
+    <text x="440" y="155" fill="#94a3b8" font-size="11" text-anchor="middle">Pay-per-call intelligence feed</text>
+  </g>
+
+  <!-- Risk Validation -->
+  <g>
+    <rect x="600" y="80" width="240" height="90" rx="10" fill="#1e293b" stroke="#fbbf24" stroke-width="1.5"/>
+    <text x="720" y="110" fill="#fde68a" font-size="11" text-anchor="middle" letter-spacing="1.5">3 · SURVIVAL ENGINE</text>
+    <text x="720" y="135" fill="#f1f5f9" font-size="15" font-weight="700" text-anchor="middle">Risk Validation</text>
+    <text x="720" y="155" fill="#94a3b8" font-size="11" text-anchor="middle">Drawdown / size / trade-count limits</text>
+  </g>
+
+  <!-- TWAK Signing -->
+  <g>
+    <rect x="880" y="80" width="280" height="90" rx="10" fill="#1e293b" stroke="#34d399" stroke-width="1.5"/>
+    <text x="1020" y="110" fill="#6ee7b7" font-size="11" text-anchor="middle" letter-spacing="1.5">4 · TWAK</text>
+    <text x="1020" y="135" fill="#f1f5f9" font-size="15" font-weight="700" text-anchor="middle">Local EIP-712 Signing</text>
+    <text x="1020" y="155" fill="#94a3b8" font-size="11" text-anchor="middle">Key never leaves the wallet</text>
+  </g>
+
+  <!-- Row 2: 4 boxes (reverse order visually under) -->
+  <!-- Execution -->
+  <g>
+    <rect x="880" y="280" width="280" height="90" rx="10" fill="#1e293b" stroke="#fb923c" stroke-width="1.5"/>
+    <text x="1020" y="310" fill="#fdba74" font-size="11" text-anchor="middle" letter-spacing="1.5">5 · BNB CHAIN</text>
+    <text x="1020" y="335" fill="#f1f5f9" font-size="15" font-weight="700" text-anchor="middle">Execution</text>
+    <text x="1020" y="355" fill="#94a3b8" font-size="11" text-anchor="middle">PancakeSwap V2 swap broadcast</text>
+  </g>
+
+  <!-- Monitoring -->
+  <g>
+    <rect x="600" y="280" width="240" height="90" rx="10" fill="#1e293b" stroke="#22d3ee" stroke-width="1.5"/>
+    <text x="720" y="310" fill="#67e8f9" font-size="11" text-anchor="middle" letter-spacing="1.5">6 · POSITION MANAGER</text>
+    <text x="720" y="335" fill="#f1f5f9" font-size="15" font-weight="700" text-anchor="middle">Monitoring</text>
+    <text x="720" y="355" fill="#94a3b8" font-size="11" text-anchor="middle">Live PnL, stop-loss / take-profit watch</text>
+  </g>
+
+  <!-- Exit -->
+  <g>
+    <rect x="320" y="280" width="240" height="90" rx="10" fill="#1e293b" stroke="#34d399" stroke-width="1.5"/>
+    <text x="440" y="310" fill="#6ee7b7" font-size="11" text-anchor="middle" letter-spacing="1.5">7 · EXIT</text>
+    <text x="440" y="335" fill="#f1f5f9" font-size="15" font-weight="700" text-anchor="middle">Take-Profit / Stop-Loss</text>
+    <text x="440" y="355" fill="#94a3b8" font-size="11" text-anchor="middle">Position closed, capital realized</text>
+  </g>
+
+  <!-- Risk Metrics Updated -->
+  <g>
+    <rect x="40" y="280" width="240" height="90" rx="10" fill="#1e293b" stroke="#fbbf24" stroke-width="1.5"/>
+    <text x="160" y="310" fill="#fde68a" font-size="11" text-anchor="middle" letter-spacing="1.5">8 · SURVIVAL ENGINE</text>
+    <text x="160" y="335" fill="#f1f5f9" font-size="15" font-weight="700" text-anchor="middle">Risk Metrics Updated</text>
+    <text x="160" y="355" fill="#94a3b8" font-size="11" text-anchor="middle">Drawdown / daily-trade counters refreshed</text>
+  </g>
+
+  <!-- Arrows row 1 -->
+  <line x1="280" y1="125" x2="318" y2="125" stroke="#22d3ee" stroke-width="2" marker-end="url(#arrow2)"/>
+  <line x1="560" y1="125" x2="598" y2="125" stroke="#22d3ee" stroke-width="2" marker-end="url(#arrow2)"/>
+  <line x1="840" y1="125" x2="878" y2="125" stroke="#22d3ee" stroke-width="2" marker-end="url(#arrow2)"/>
+
+  <!-- Arrow down right side -->
+  <line x1="1020" y1="170" x2="1020" y2="278" stroke="#22d3ee" stroke-width="2" marker-end="url(#arrow2)"/>
+
+  <!-- Arrows row 2 (right to left) -->
+  <line x1="878" y1="325" x2="842" y2="325" stroke="#22d3ee" stroke-width="2" marker-end="url(#arrow2)"/>
+  <line x1="598" y1="325" x2="562" y2="325" stroke="#22d3ee" stroke-width="2" marker-end="url(#arrow2)"/>
+  <line x1="318" y1="325" x2="282" y2="325" stroke="#22d3ee" stroke-width="2" marker-end="url(#arrow2)"/>
+
+  <!-- Loop back arrow (Risk Metrics Updated -> Funding Signal) -->
+  <path d="M 160 280 C 160 220 160 200 160 172" stroke="#475569" stroke-width="2" stroke-dasharray="5,5" fill="none" marker-end="url(#arrow2)"/>
+  <text x="195" y="225" fill="#64748b" font-size="11">next cycle</text>
+
+  <text x="600" y="430" fill="#64748b" font-size="12" text-anchor="middle" letter-spacing="1">
+    Signal → x402 Purchase → Risk Validation → TWAK Signing → Execution → Monitoring → Exit → Risk Metrics Updated
+  </text>
+</svg>

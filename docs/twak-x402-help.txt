@@ -1,0 +1,14 @@
+Usage: twak x402 [options] [command]
+
+x402 micropayment protocol — pay HTTP endpoints that require on-chain payment
+
+Options:
+  -h, --help               display help for command
+
+Commands:
+  request [options] <url>  Make an HTTP request to an x402-gated endpoint,
+                           signing a payment authorization if required
+  quote [options] <url>    Preview an x402 endpoint's payment options without
+                           signing. Read-only; no wallet needed.
+  info                     Show x402 client information and usage
+  help [command]           display help for command

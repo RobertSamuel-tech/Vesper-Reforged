@@ -1,0 +1,22 @@
+Usage: twak wallet [options] [command]
+
+Manage agent wallet
+
+Options:
+  -h, --help              display help for command
+
+Commands:
+  create [options]        Create a new agent wallet
+  address [options]       Get wallet address for a chain
+  addresses [options]     List all wallet addresses
+  balance [options]       Get wallet balance on a chain (native + token
+                          holdings)
+  keychain                Manage wallet password in OS keychain
+  connect [options]       Connect external wallet via WalletConnect
+  status [options]        Check wallet configuration status
+  portfolio [options]     Show portfolio balances and USD values across chains,
+                          including token holdings
+  sign-message [options]  Sign a message with the agent wallet
+  register [options]      Register wallet addresses with Trust Wallet backend
+                          (enables token holdings)
+  help [command]          display help for command
