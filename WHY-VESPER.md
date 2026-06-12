@@ -1,4 +1,4 @@
-# Why VESPER Wins
+# Why VESPER 
 
 **Most teams built trading bots. We built an autonomous operator.**
 
@@ -6,14 +6,14 @@ A trading bot executes a strategy. An operator runs a business: it acquires the 
 
 ---
 
-## Why Judges Care
+## Judges
 
 - **The full lifecycle is real, not staged.** Funding signal → x402 purchase → risk validation → TWAK signing → on-chain execution → monitoring → exit → updated risk metrics. Every step is visible on the dashboard, in real time, with real transaction hashes.
 - **The hard limits are actually hard.** `agent/src/risk/survival.ts` is a single file of non-configurable constants — 15% max drawdown, 10% max position size, 3% stop-loss, 4% take-profit, 5 trades/day, 5% daily loss cap, 30% blow-up halt. There is no flag that turns these off.
 - **It demonstrates judgment, not just automation.** The agent doesn't just execute — it *decides not to*. Refusing a trade because the intelligence wasn't purchased, or because a position would breach sizing limits, is itself the deliverable.
 - **It's verifiable.** Every claim — the x402 receipt, the TWAK signature, the BNB Chain transaction — has an on-chain or on-disk artifact behind it. Nothing here is "trust us."
 
-## Why Sponsors Care
+##  Sponsors 
 
 - **x402 is the agent's information supply chain**, not a bolted-on API call. Without a successful x402 purchase, VESPER will not act on a signal — the integration is a hard gate, not a feature flag.
 - **Trust Wallet (TWAK) is the security boundary that makes "autonomous" safe to say out loud.** An agent that holds its own keys is an agent that can be drained. VESPER's keys never leave the Trust Wallet environment, and every signature is EIP-712, locally produced.
